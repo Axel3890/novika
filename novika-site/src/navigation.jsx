@@ -6,7 +6,7 @@ import './navigation.css';
 const items = [
   ['Inicio', '#inicio'],
   ['Servicios', '#servicios', 'Desarrollo web, software y diseño'],
-  ['Referencias', '#proyectos', 'Webs e interfaces para explorar'],
+  ['Trabajos', '#proyectos', 'Mystica Studio, Active Solutions y Rodaria'],
   ['Proceso', '#proceso', 'De la primera charla al lanzamiento'],
   ['Preguntas', '#preguntas'],
 ].map(([label, link, description]) => ({ label, link, description }));
