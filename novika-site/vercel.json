@@ -3,5 +3,23 @@
   "framework": null,
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "https://novika.com.ar/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "novika-site-8xu6.vercel.app"
+        }
+      ],
+      "destination": "https://novika.com.ar/:path*",
+      "permanent": true
+    }
+  ]
 }
