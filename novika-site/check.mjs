@@ -6,5 +6,5 @@ const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
 if(new Set(ids).size!==ids.length)throw Error('Duplicate IDs');
 for(const [,id] of html.matchAll(/href="#([^"]+)"/g))if(!ids.includes(id))throw Error(`Missing anchor ${id}`);
 for(const [,asset] of html.matchAll(/(?:src|href)="(assets\/[^"]+)"/g))if(!existsSync('dist/'+asset))throw Error(`Missing asset ${asset}`);
-for(const name of ['prefers-reduced-motion','aria-expanded','showModal','createObjectURL'])if(!(html+readFileSync('src/menu/StaggeredMenu.jsx','utf8')).includes(name))throw Error(`Missing ${name}`);
+for(const name of ['prefers-reduced-motion','aria-expanded','showModal','/api/contact'])if(!(html+readFileSync('src/menu/StaggeredMenu.jsx','utf8')).includes(name))throw Error(`Missing ${name}`);
 console.log('PASS: JavaScript syntax, unique IDs, navigation targets, local assets, accessible interaction hooks.');
